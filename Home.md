@@ -1,2 +1,1 @@
-# K Street Media
-The Wiki
+K Street Wiki 
